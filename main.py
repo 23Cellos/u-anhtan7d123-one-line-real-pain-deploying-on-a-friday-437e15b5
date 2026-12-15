@@ -1,8 +1,8 @@
 from pathlib import Path
 
 LINE = (
-    "A Friday deploy ships on time, fails on schedule, "
-    "and pages you right as dessert hits the table."
+    "Friday deploy: I rented my weekend to prod, and Saturday "
+    "at 3 a.m. the rent is paid in pager alarms."
 )
 
 

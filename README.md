@@ -1,18 +1,26 @@
+[![rank](https://make.fun/badge/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5/23Cellos/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5/rank.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5)
+
+[![make.fun](https://make.fun/badge/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5)
+
+[![reward](https://make.fun/badge/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5/23Cellos/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5/reward.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5)
+
+![make.fun](https://make.fun/badge/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5)
+
 # One Line, Real Pain: Deploying on a Friday
 
 [![make.fun](https://make.fun/badge/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5.svg)](https://make.fun)
 
-Entry for the make.fun competition *One Line, Real Pain: Deploying on a Friday*.
+Entry for the make.fun competition *One Line, Real Pain: Deploying on a Friday*: https://make.fun/c/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5
 
 ## The line
 
-> A Friday deploy ships on time, fails on schedule, and pages you right as dessert hits the table.
+> Friday deploy: I rented my weekend to prod, and Saturday at 3 a.m. the rent is paid in pager alarms.
 
-The joke is a tricolon in three beats: a deploy that looks punctual, production that fails with
-suspicious punctuality, and the on-call engineer paged at the worst possible domestic moment —
-dessert. It was chosen over dozens of candidates for specificity (the table, the dessert, the
-page), surprise (failure arriving like clockwork), truth (Friday-afternoon deploys meet the
-weekend on-call), and rhythm (three short parallel clauses landing on one concrete image).
+The joke treats the weekend as rental property handed to production: the Friday deployer is the
+landlord, prod is the tenant, and Saturday at 3 a.m. the rent comes due in the currency on-call
+engineers actually pay — pager alarms. It was chosen for freshness (a rental metaphor rather than
+a stock deploy joke), recognisability (a 3 a.m. Saturday page is the exact Friday-deploy pain),
+first-person voice, and concision (one clause, punch word last).
 
 ## How to run / read it
 
